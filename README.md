@@ -1,0 +1,2 @@
+# ensobot
+ensobot Discord bot
